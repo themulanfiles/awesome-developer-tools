@@ -74,6 +74,11 @@
   
 <img src="https://insomnia.rest/static/main-ac0a1732afac19acce5ad6825595c3bb-f3479.webp">
 
+## [Spiderhash](https://spiderhash.io/) - Webhook debugging and request inspection platform
+
+  - Create unique webhook endpoints to capture and inspect API callbacks in real time
+  - Replay and validate webhook payloads during integration testing
+
 ## [Alfred](https://www.alfredapp.com/) - Spotlight search alternative
 
   - Clipboard manager with search history
