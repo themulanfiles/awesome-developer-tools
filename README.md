@@ -23,6 +23,7 @@
   - [Tmuxinator - Manage complex tmux sessions easily](#tmuxinator---manage-complex-tmux-sessions-easily)
   - [W3M](#w3m)
   - [exa](#exa)
+  - [Agent QA - Natural-language web and mobile QA from the command line](#agent-qa---natural-language-web-and-mobile-qa-from-the-command-line)
 - [Web Browsers](#web-browsers)
   - [Chrome](#chrome)
     - [Extensions](#extensions)
@@ -165,6 +166,11 @@
   - Icons
   - Colors
   - Github integration
+
+## [Agent QA](https://github.com/vostride/agent-qa) - Natural-language web and mobile QA from the command line
+
+  - Persists test knowledge between runs
+  - Also exposes an MCP server
 
 # Web Browsers
 
